@@ -48,7 +48,7 @@ An interactive Power BI dashboard analyzing **1,243 IPL matches** (**1,218 compl
 * **Context & Filtering:** `season` slicer paired with a dynamic `Season Winner` indicator.
 * **Visuals:** Total wins ranking across all 15 franchises and seasonal 1st- vs. 2nd-innings average score trends.
 
-![Executive Overview](exports/page1_executive_overview.png)
+![Executive Overview](documentation/page1_executive_overview.png)
 
 ### Page 2: Toss, Venue, Chase Dynamics
 * **KPI Strip:** Toss Win %, Bat First Win %, Chase Win %, Avg Win Margin (Runs), and Avg Win By Wickets.
@@ -57,7 +57,7 @@ An interactive Power BI dashboard analyzing **1,243 IPL matches** (**1,218 compl
   * **Toss Decision Impact:** `Bat First Wins` vs. `Chase Wins` grouped by `toss_decision` (`field` vs. `bat`).
   * **Top 10 Venues:** Defended vs. chased match outcomes across the 10 highest-volume stadiums.
 
-![Toss, Venue, Chase Dynamics](exports/page2_toss_venue_chase_dynamics.png)
+![Toss, Venue, Chase Dynamics](dashboard/page2_toss_venue_chase_dynamics.png)
 
 ---
 
